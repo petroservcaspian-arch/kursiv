@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b0c0f" />
+  <meta name="description" content="KURSIV — маркетинговое агентство в Атырау: SMM-продвижение, брендинг, логотипы и фирменные шаблоны. White label брендбуки. WhatsApp: +7 788 340 2333." />
+  <title>KURSIV — Marketing Agency • Atyrau</title>
+
+  <!-- Fonts (элегантная засечка под референс) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body class="theme-dark">
+  <!-- Background -->
+  <canvas id="bgParticles" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Top progress -->
+  <div class="top-progress" aria-hidden="true">
+    <div class="top-progress__bar" id="scrollBar"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="KURSIV — на главную">
+        <span class="brand__wordmark" aria-hidden="true">kursiv</span>
+        <span class="brand__meta">MARKETING AGENCY<br/>ATYRAU</span>
+      </a>
+
+      <nav class="nav" aria-label="Главная навигация">
+        <a class="nav__link" href="#services">Услуги</a>
+        <a class="nav__link" href="#work">Кейсы</a>
+        <a class="nav__link" href="#process">Процесс</a>
+        <a class="nav__link" href="#pricing">Пакеты</a>
+        <a class="nav__link" href="#faq">FAQ</a>
+        <a class="nav__link" href="#contact">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Переключить тему">
+          <span class="icon-btn__dot" aria-hidden="true"></span>
+        </button>
+
+        <a class="btn btn--primary magnetic" target="_blank" rel="noopener"
+           href="http://wa.me/7788340233">
+          WhatsApp
+          <span class="btn__shine" aria-hidden="true"></span>
+        </a>
+
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="drawer" id="drawer" aria-hidden="true">
+      <div class="drawer__panel">
+        <div class="drawer__top">
+          <div class="drawer__brand">
+            <div class="drawer__word">kursiv</div>
+            <div class="drawer__sub">MARKETING AGENCY • ATYRAU</div>
+          </div>
+          <button class="icon-btn" id="drawerClose" type="button" aria-label="Закрыть меню">
+            ✕
+          </button>
+        </div>
+
+        <div class="drawer__links">
+          <a class="drawer__link" href="#services">Услуги</a>
+          <a class="drawer__link" href="#work">Кейсы</a>
+          <a class="drawer__link" href="#process">Процесс</a>
+          <a class="drawer__link" href="#pricing">Пакеты</a>
+          <a class="drawer__link" href="#faq">FAQ</a>
+          <a class="drawer__link" href="#contact">Контакты</a>
+        </div>
+
+        <div class="drawer__cta">
+          <a class="btn btn--primary btn--full" target="_blank" rel="noopener" href="http://wa.me/7788340233">Написать в WhatsApp</a>
+          <a class="btn btn--ghost btn--full" target="_blank" rel="noopener" href="https://instagram.com/kursiv_kz">@kursiv_kz</a>
+        </div>
+
+        <div class="drawer__fineprint">
+          <div>© <span id="year"></span> KURSIV</div>
+          <div>White label • SMM • Branding • Design</div>
+        </div>
+      </div>
+      <div class="drawer__backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <div class="pill reveal">
+            <span class="pill__dot" aria-hidden="true"></span>
+            Маркетинг-агентство • Атырау • White label
+          </div>
+
+          <h1 class="hero__title reveal" data-stagger="1">
+            <span class="hero__titleLine">kursiv</span>
+            <span class="hero__titleLine hero__titleLine--sub">Marketing Agency</span>
+          </h1>
+
+          <p class="hero__lead reveal" data-stagger="2">
+            Системно растим бизнес через <b>SMM-продвижение</b>, <b>брендинг</b> и <b>дизайн</b>.
+            Делаем так, чтобы вас понимали с первого касания — и покупали.
+          </p>
+
+          <div class="hero__cta reveal" data-stagger="3">
+            <a class="btn btn--primary btn--lg magnetic" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+              Запуск / консультация
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+
+            <a class="btn btn--ghost btn--lg" target="_blank" rel="noopener" href="https://instagram.com/kursiv_kz">
+              Instagram: @kursiv_kz
+            </a>
+          </div>
+
+          <div class="hero__stats reveal" data-stagger="4">
+            <div class="stat">
+              <div class="stat__num"><span class="counter" data-to="21">0</span>+</div>
+              <div class="stat__label">упакованных брендов</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num"><span class="counter" data-to="180">0</span>+</div>
+              <div class="stat__label">креативов / месяц</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num"><span class="counter" data-to="12">0</span></div>
+              <div class="stat__label">дней до результата</div>
+            </div>
+          </div>
+
+          <div class="hero__note reveal" data-stagger="5">
+            <span class="hero__noteIcon" aria-hidden="true">✦</span>
+            Упор на чистый дизайн + понятный смысл. Никакой “воды” — только то, что продаёт.
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-card reveal" data-stagger="2">
+            <div class="hero-card__top">
+              <div class="chip">White label</div>
+              <div class="chip chip--ghost">Brandbook</div>
+            </div>
+
+            <div class="hero-card__mock">
+              <!-- Мокап "обложки брендбука" -->
+              <div class="mockbook">
+                <div class="mockbook__cover">
+                  <div class="mockbook__logo">k</div>
+                  <div class="mockbook__title">KURSIV<br><span>brand system</span></div>
+                  <div class="mockbook__bar"></div>
+                </div>
+                <div class="mockbook__page">
+                  <div class="mockbook__swatches">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                  <div class="mockbook__lines">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mockbook__grid">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-card__bottom">
+              <div class="hero-card__hint">SMM • Branding • Design</div>
+              <button class="btn btn--tiny btn--ghost" type="button" id="copyWhatsApp" data-copy="http://wa.me/7788340233">
+                Скопировать WhatsApp ссылку
+              </button>
+            </div>
+          </div>
+
+          <div class="floating-badges" aria-hidden="true">
+            <div class="badge badge--a">STRATEGY</div>
+            <div class="badge badge--b">CONTENT</div>
+            <div class="badge badge--c">IDENTITY</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__marquee" aria-hidden="true">
+        <div class="marquee">
+          <div class="marquee__track">
+            <span>kursiv</span><span>•</span><span>smm</span><span>•</span><span>branding</span><span>•</span><span>logo</span><span>•</span><span>templates</span><span>•</span>
+            <span>white label</span><span>•</span><span>atyrau</span><span>•</span><span>kursiv</span><span>•</span><span>smm</span><span>•</span><span>branding</span><span>•</span>
+            <span>logo</span><span>•</span><span>templates</span><span>•</span><span>white label</span><span>•</span><span>atyrau</span><span>•</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__kicker reveal">Три направления</div>
+          <h2 class="section__title reveal">Услуги, которые дают измеримый эффект</h2>
+          <p class="section__desc reveal">
+            Всё строим на логике: аудит → гипотезы → контент/дизайн → запуск → аналитика → усиление.
+          </p>
+        </div>
+
+        <div class="services">
+          <article class="service-card reveal" data-service="smm">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+                <path d="M4 14c3-6 13-6 16 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M6 18c2-4 10-4 12 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+                <path d="M8 21c1-2 6-2 8 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+                <path d="M12 3v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M9 6h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+
+            <h3 class="service-card__title">SMM-продвижение</h3>
+            <p class="service-card__text">
+              Упаковка профиля, контент-система, рубрикатор, креативы, сторис-воронка, лид-поток.
+              Вы не “ведёте инсту” — вы строите канал продаж.
+            </p>
+
+            <ul class="service-card__list">
+              <li>Аудит и позиционирование</li>
+              <li>Контент-план + сценарии</li>
+              <li>Дизайн-шаблоны и сетка</li>
+              <li>Метрики и отчётность</li>
+            </ul>
+
+            <div class="service-card__bottom">
+              <button class="btn btn--ghost btn--sm serviceMore" type="button" data-open="modalSMM">
+                Посмотреть состав работ
+              </button>
+              <a class="btn btn--primary btn--sm" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+                Запросить КП
+                <span class="btn__shine" aria-hidden="true"></span>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-service="branding">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+                <path d="M6 20V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M8 3h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M9 10h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M9 14h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+                <path d="M9 18h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+              </svg>
+            </div>
+
+            <h3 class="service-card__title">Брендинг</h3>
+            <p class="service-card__text">
+              Превращаем хаос “как-то продаём” в ясную систему: кто вы, кому вы нужны, как вы звучите,
+              как выглядите, почему вам доверяют.
+            </p>
+
+            <ul class="service-card__list">
+              <li>Позиционирование и УТП</li>
+              <li>Тон общения (tone of voice)</li>
+              <li>Визуальная система</li>
+              <li>Brandbook / White label</li>
+            </ul>
+
+            <div class="service-card__bottom">
+              <button class="btn btn--ghost btn--sm serviceMore" type="button" data-open="modalBranding">
+                Что входит в брендбук
+              </button>
+              <a class="btn btn--primary btn--sm" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+                Рассчитать стоимость
+                <span class="btn__shine" aria-hidden="true"></span>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-service="design">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+                <path d="M4 17l6-6 4 4 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M6 19h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+                <path d="M6 5h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+                <path d="M6 8h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+              </svg>
+            </div>
+
+            <h3 class="service-card__title">Лого + фирменные шаблоны</h3>
+            <p class="service-card__text">
+              Логотип, визитки, презентации, лендинги, посты/сторис-шаблоны — всё в едином стиле,
+              чтобы бренд выглядел дорого и узнаваемо.
+            </p>
+
+            <ul class="service-card__list">
+              <li>Логотип (варианты + сетка)</li>
+              <li>Палитра, типографика</li>
+              <li>Шаблоны постов/сторис</li>
+              <li>Визитки / лендинги</li>
+            </ul>
+
+            <div class="service-card__bottom">
+              <button class="btn btn--ghost btn--sm serviceMore" type="button" data-open="modalDesign">
+                Примеры мокапов
+              </button>
+              <a class="btn btn--primary btn--sm" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+                Заказать дизайн
+                <span class="btn__shine" aria-hidden="true"></span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="callout reveal">
+          <div class="callout__left">
+            <div class="callout__title">Нужен быстрый старт?</div>
+            <div class="callout__text">Сделаем экспресс-упаковку за 7–10 дней: профиль + сетка + 30 шаблонов + mini-брендбук.</div>
+          </div>
+          <div class="callout__right">
+            <a class="btn btn--primary btn--lg magnetic" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+              Написать в WhatsApp
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / PORTFOLIO -->
+    <section class="section section--muted" id="work">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__kicker reveal">Кейсы и визуалы</div>
+          <h2 class="section__title reveal">White label брендбуки и фирменные системы</h2>
+          <p class="section__desc reveal">
+            Ниже — демонстрационные “white label” примеры: они выглядят как реальный брендбук/презентация и подходят для продаж.
+          </p>
+        </div>
+
+        <div class="work-grid">
+          <!-- Case 1 -->
+          <article class="work-card reveal">
+            <div class="work-card__media">
+              <img
+                src="./images/whitelabel.jpg"
+                alt="Brandbook cover mock"
+                loading="lazy"
+              />
+              <div class="work-card__overlay"></div>
+              <button class="work-card__zoom" type="button" data-lightbox="case1" aria-label="Открыть кейс 1">⤢</button>
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__tag">Brandbook</div>
+              <h3 class="work-card__title">Minimal Black / White Label</h3>
+              <p class="work-card__text">Сдержанная премиальная система: строгая сетка, акценты, правила использования лого.</p>
+              <div class="work-card__meta">
+                <span>Палитра • Типографика</span>
+                <span>Лого-гайд • Мокапы</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 2 -->
+          <article class="work-card reveal">
+            <div class="work-card__media">
+              <img
+                src="./images/businesscard.jpg"
+                alt="Brand identity on paper"
+                loading="lazy"
+              />
+              <div class="work-card__overlay"></div>
+              <button class="work-card__zoom" type="button" data-lightbox="case2" aria-label="Открыть кейс 2">⤢</button>
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__tag">Identity</div>
+              <h3 class="work-card__title">Система носителей</h3>
+              <p class="work-card__text">Визитки, обложки, шаблоны сторис/постов, правила по композиции и акцентам.</p>
+              <div class="work-card__meta">
+                <span>Шаблоны • Носители</span>
+                <span>Ритм • Иерархия</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 3 -->
+          <article class="work-card reveal">
+            <div class="work-card__media">
+              <img
+                src="./images/graphic.jpg"
+                alt="Abstract gradient brand visual"
+                loading="lazy"
+              />
+              <div class="work-card__overlay"></div>
+              <button class="work-card__zoom" type="button" data-lightbox="case3" aria-label="Открыть кейс 3">⤢</button>
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__tag">Visual</div>
+              <h3 class="work-card__title">Графические элементы</h3>
+              <p class="work-card__text">Инфографика, паттерны, текстуры, “металлический” блеск — всё под узнаваемость.</p>
+              <div class="work-card__meta">
+                <span>Паттерны • Градиенты</span>
+                <span>3D-акценты • Glow</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 4: Inline SVG brandbook pages (white label) -->
+          <article class="work-card reveal">
+            <div class="work-card__media work-card__media--svg">
+              <svg class="brandbook-svg" viewBox="0 0 1200 800" role="img" aria-label="White label brandbook pages">
+                <defs>
+                  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+                    <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+                  </linearGradient>
+                </defs>
+                <rect x="0" y="0" width="1200" height="800" rx="36" fill="url(#g1)" stroke="rgba(255,255,255,.12)"/>
+                <rect x="70" y="70" width="460" height="660" rx="26" fill="rgba(0,0,0,.28)" stroke="rgba(255,255,255,.10)"/>
+                <rect x="670" y="70" width="460" height="660" rx="26" fill="rgba(0,0,0,.18)" stroke="rgba(255,255,255,.10)"/>
+
+                <text x="120" y="160" fill="rgba(255,255,255,.85)" font-size="64" font-family="Cormorant Garamond, serif">kursiv</text>
+                <text x="120" y="205" fill="rgba(255,255,255,.55)" font-size="20" font-family="Inter, sans-serif">WHITE LABEL BRANDBOOK</text>
+
+                <text x="720" y="140" fill="rgba(255,255,255,.65)" font-size="18" font-family="Inter, sans-serif">COLOR SYSTEM</text>
+                <rect x="720" y="170" width="150" height="40" rx="12" fill="rgba(255,255,255,.85)"/>
+                <rect x="880" y="170" width="150" height="40" rx="12" fill="rgba(255,255,255,.16)"/>
+                <rect x="1040" y="170" width="70" height="40" rx="12" fill="rgba(255,255,255,.06)"/>
+
+                <text x="720" y="270" fill="rgba(255,255,255,.65)" font-size="18" font-family="Inter, sans-serif">TYPOGRAPHY</text>
+                <rect x="720" y="295" width="390" height="10" rx="5" fill="rgba(255,255,255,.22)"/>
+                <rect x="720" y="320" width="330" height="10" rx="5" fill="rgba(255,255,255,.18)"/>
+                <rect x="720" y="345" width="270" height="10" rx="5" fill="rgba(255,255,255,.14)"/>
+
+                <text x="720" y="430" fill="rgba(255,255,255,.65)" font-size="18" font-family="Inter, sans-serif">LOGO GRID</text>
+                <g opacity="0.35">
+                  <path d="M720 460H1110" stroke="rgba(255,255,255,.35)"/>
+                  <path d="M720 510H1110" stroke="rgba(255,255,255,.25)"/>
+                  <path d="M720 560H1110" stroke="rgba(255,255,255,.20)"/>
+                  <path d="M720 610H1110" stroke="rgba(255,255,255,.16)"/>
+                  <path d="M760 450V650" stroke="rgba(255,255,255,.12)"/>
+                  <path d="M820 450V650" stroke="rgba(255,255,255,.12)"/>
+                  <path d="M880 450V650" stroke="rgba(255,255,255,.12)"/>
+                  <path d="M940 450V650" stroke="rgba(255,255,255,.12)"/>
+                  <path d="M1000 450V650" stroke="rgba(255,255,255,.12)"/>
+                  <path d="M1060 450V650" stroke="rgba(255,255,255,.12)"/>
+                </g>
+                <text x="120" y="290" fill="rgba(255,255,255,.6)" font-size="16" font-family="Inter, sans-serif">
+                  Brand voice: clear • calm • premium • practical
+                </text>
+                <rect x="120" y="320" width="340" height="10" rx="5" fill="rgba(255,255,255,.22)"/>
+                <rect x="120" y="345" width="300" height="10" rx="5" fill="rgba(255,255,255,.18)"/>
+                <rect x="120" y="370" width="260" height="10" rx="5" fill="rgba(255,255,255,.14)"/>
+
+                <text x="120" y="470" fill="rgba(255,255,255,.65)" font-size="18" font-family="Inter, sans-serif">APPLICATION</text>
+                <rect x="120" y="500" width="380" height="200" rx="20" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.10)"/>
+                <rect x="150" y="530" width="180" height="20" rx="10" fill="rgba(255,255,255,.22)"/>
+                <rect x="150" y="565" width="250" height="12" rx="6" fill="rgba(255,255,255,.14)"/>
+                <rect x="150" y="590" width="220" height="12" rx="6" fill="rgba(255,255,255,.12)"/>
+                <rect x="150" y="615" width="190" height="12" rx="6" fill="rgba(255,255,255,.10)"/>
+              </svg>
+
+              <div class="work-card__overlay"></div>
+              <button class="work-card__zoom" type="button" data-lightbox="case4" aria-label="Открыть кейс 4">⤢</button>
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__tag">White label</div>
+              <h3 class="work-card__title">Брендбук “под ключ”</h3>
+              <p class="work-card__text">От правил логотипа до носителей: чтобы любой дизайнер мог продолжать стиль без ошибок.</p>
+              <div class="work-card__meta">
+                <span>Guidelines • Grid</span>
+                <span>Color • Type</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mini-cta reveal">
+          <div class="mini-cta__text">
+            Хочешь такие же визуалы под твой бизнес?
+            <span class="mini-cta__muted">Сделаем white label в твоей нише: медицина, услуги, строительство, b2b, рестораны.</span>
+          </div>
+          <div class="mini-cta__actions">
+            <a class="btn btn--primary magnetic" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+              Получить примеры
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+            <a class="btn btn--ghost" target="_blank" rel="noopener" href="https://instagram.com/kursiv_kz">Смотреть Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__kicker reveal">Как мы работаем</div>
+          <h2 class="section__title reveal">Процесс: от смысла к визуалу и продажам</h2>
+          <p class="section__desc reveal">
+            Сначала логика и структура, потом креатив. Так меньше хаоса и быстрее результат.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="step reveal">
+            <div class="step__num">01</div>
+            <div class="step__body">
+              <h3 class="step__title">Диагностика</h3>
+              <p class="step__text">Цели, аудитория, продукт, конкуренты, слабые места, точки роста. Фиксируем метрики.</p>
+              <div class="step__tags">
+                <span class="tag">Аудит</span><span class="tag">ЦА</span><span class="tag">УТП</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__num">02</div>
+            <div class="step__body">
+              <h3 class="step__title">Система</h3>
+              <p class="step__text">Позиционирование, тон общения, структура контента, визуальная сетка, шаблоны.</p>
+              <div class="step__tags">
+                <span class="tag">Tone of voice</span><span class="tag">Сетка</span><span class="tag">Шаблоны</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__num">03</div>
+            <div class="step__body">
+              <h3 class="step__title">Производство</h3>
+              <p class="step__text">Дизайн, копирайт, монтаж, инфографика, брендбук/white label, лендинги.</p>
+              <div class="step__tags">
+                <span class="tag">Design</span><span class="tag">Copy</span><span class="tag">Video</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__num">04</div>
+            <div class="step__body">
+              <h3 class="step__title">Запуск и усиление</h3>
+              <p class="step__text">Публикации, тесты гипотез, корректировки, отчёты. Выращиваем то, что работает.</p>
+              <div class="step__tags">
+                <span class="tag">Analytics</span><span class="tag">A/B</span><span class="tag">Growth</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="split reveal">
+          <div class="split__left">
+            <h3 class="split__title">Главная ставка — на доверие</h3>
+            <p class="split__text">
+              В бизнесе побеждает не тот, кто “красив”, а тот, кто понятнее и стабильнее.
+              Мы делаем бренд таким, чтобы люди видели качество ещё до покупки.
+            </p>
+            <div class="split__bullets">
+              <div class="bullet"><span class="bullet__dot"></span> Сильный смысл и позиционирование</div>
+              <div class="bullet"><span class="bullet__dot"></span> Дорогой визуал без лишнего</div>
+              <div class="bullet"><span class="bullet__dot"></span> Контент, который продаёт</div>
+            </div>
+          </div>
+
+          <div class="split__right">
+            <div class="quote-card">
+              <div class="quote-card__mark">“</div>
+              <div class="quote-card__text">
+                Ваш бренд — обещание. Если оформление, текст и подача не соответствуют,
+                клиент найдет тех кто соответствует . Наша цель — создать это соответствие .
+              </div>
+              <div class="quote-card__by">KURSIV • Atyrau</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section section--muted" id="pricing">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__kicker reveal">Пакеты</div>
+          <h2 class="section__title reveal">Выберите формат работы</h2>
+          <p class="section__desc reveal">
+            Цены зависят от объёма. Нажми “Запросить КП” — уточним задачу и соберём смету под цели.
+          </p>
+        </div>
+
+        <div class="pricing">
+          <article class="price-card reveal">
+            <div class="price-card__top">
+              <div class="price-card__name">Start</div>
+              <div class="price-card__badge">быстрый старт</div>
+            </div>
+            <div class="price-card__value">SMM упаковка</div>
+            <ul class="price-card__list">
+              <li>Аудит профиля</li>
+              <li>Сетка + 20–30 шаблонов</li>
+              <li>Контент-план на 2 недели</li>
+              <li>Оформление highlights</li>
+            </ul>
+            <a class="btn btn--primary btn--full magnetic" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+              Запросить КП
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+          </article>
+
+          <article class="price-card price-card--featured reveal">
+            <div class="price-card__glow" aria-hidden="true"></div>
+            <div class="price-card__top">
+              <div class="price-card__name">Pro</div>
+              <div class="price-card__badge">рекомендуем</div>
+            </div>
+            <div class="price-card__value">SMM + дизайн</div>
+            <ul class="price-card__list">
+              <li>Стратегия + рубрикатор</li>
+              <li>Креативы: посты/сторис</li>
+              <li>Воронка лидов</li>
+              <li>Отчёты и улучшения</li>
+            </ul>
+            <a class="btn btn--primary btn--full magnetic" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+              Запросить КП
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+            <div class="price-card__note">Подходит, если надо стабильно получать заявки.</div>
+          </article>
+
+          <article class="price-card reveal">
+            <div class="price-card__top">
+              <div class="price-card__name">Brand</div>
+              <div class="price-card__badge">white label</div>
+            </div>
+            <div class="price-card__value">Брендинг</div>
+            <ul class="price-card__list">
+              <li>Позиционирование + УТП</li>
+              <li>Лого (варианты)</li>
+              <li>Палитра, типографика</li>
+              <li>Брендбук + носители</li>
+            </ul>
+            <a class="btn btn--primary btn--full magnetic" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+              Запросить КП
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+          </article>
+        </div>
+
+        <div class="logos reveal" aria-label="Инструменты и форматы">
+          <div class="logos__item">Brandbook</div>
+          <div class="logos__item">SMM</div>
+          <div class="logos__item">Logo</div>
+          <div class="logos__item">Templates</div>
+          <div class="logos__item">Landing</div>
+          <div class="logos__item">Guidelines</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__kicker reveal">Вопросы</div>
+          <h2 class="section__title reveal">FAQ </h2>
+        </div>
+
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary class="faq__q">Сколько времени занимает упаковка?</summary>
+            <div class="faq__a">
+              Обычно 7–14 дней в зависимости от объёма: нужен ли брендбук, сколько шаблонов, есть ли контент/фото.
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary class="faq__q">Вы делаете “под ключ” без моего участия?</summary>
+            <div class="faq__a">
+              Полностью без участия невозможно (нужны вводные по продукту), но мы минимизируем нагрузку: даём чек-лист, берём интервью и всё собираем сами.
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary class="faq__q">Можно только логотип и шаблоны?</summary>
+            <div class="faq__a">
+              Да. Делается пакет “Лого + фирменная система”: палитра, шрифты, сетка, шаблоны постов/сторис, визитки/обложки.
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary class="faq__q">Что такое white label брендбук?</summary>
+            <div class="faq__a">
+              Это брендбук, который выглядит как премиальный продукт и подходит для презентации клиентам/команде: правила, сетки, носители, примеры.
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary class="faq__q">Как вы измеряете результат в SMM?</summary>
+            <div class="faq__a">
+              Фиксируем KPI: охваты, вовлечённость, клики, заявки, конверсия в диалог. Отчётность + корректировки каждую неделю/две.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--muted" id="contact">
+      <div class="container">
+        <div class="contact">
+          <div class="contact__left reveal">
+            <h2 class="contact__title">Давай соберём тебе стиль, который продаёт</h2>
+            <p class="contact__text">
+              Напиши в WhatsApp: пришли нишу + цель + ссылку на Instagram (если есть).
+              Мы ответим, предложим план и формат.
+            </p>
+
+            <div class="contact__actions">
+              <a class="btn btn--primary btn--lg magnetic" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+                WhatsApp: +7 788 340 2333
+                <span class="btn__shine" aria-hidden="true"></span>
+              </a>
+              <a class="btn btn--ghost btn--lg" target="_blank" rel="noopener" href="https://instagram.com/kursiv_kz">
+                Instagram: @kursiv_kz
+              </a>
+            </div>
+
+            <div class="contact__chips">
+              <span class="chip">SMM</span>
+              <span class="chip">Branding</span>
+              <span class="chip">Logo</span>
+              <span class="chip">Templates</span>
+              <span class="chip">Landing</span>
+              <span class="chip">White label</span>
+            </div>
+          </div>
+
+          <div class="contact__right reveal">
+            <form class="form" id="leadForm" autocomplete="on">
+              <div class="form__row">
+                <label class="form__label" for="name">Имя</label>
+                <input class="form__input" id="name" name="name" type="text" placeholder="Как к вам обращаться" required />
+              </div>
+              <div class="form__row">
+                <label class="form__label" for="phone">Контакт</label>
+                <input class="form__input" id="phone" name="phone" type="text" placeholder="WhatsApp / телефон" required />
+              </div>
+              <div class="form__row">
+                <label class="form__label" for="goal">Цель</label>
+                <select class="form__input" id="goal" name="goal" required>
+                  <option value="" selected disabled>Выберите</option>
+                  <option>SMM-продвижение</option>
+                  <option>Брендинг</option>
+                  <option>Лого + шаблоны</option>
+                  <option>Лендинг</option>
+                  <option>Комплекс</option>
+                </select>
+              </div>
+              <div class="form__row">
+                <label class="form__label" for="msg">Комментарий</label>
+                <textarea class="form__input form__input--textarea" id="msg" name="msg" rows="4" placeholder="Ниша, сроки, что уже есть/нет"></textarea>
+              </div>
+
+              <button class="btn btn--primary btn--full magnetic" type="submit">
+                Отправить в WhatsApp
+                <span class="btn__shine" aria-hidden="true"></span>
+              </button>
+
+              <div class="form__fine">
+                Нажимая “Отправить”, вы просто формируете сообщение в WhatsApp — никаких скрытых отправок.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">kursiv</div>
+          <div class="footer__sub">MARKETING AGENCY • ATYRAU</div>
+        </div>
+
+        <div class="footer__mid">
+          <a class="footer__link" href="#services">Услуги</a>
+          <a class="footer__link" href="#work">Кейсы</a>
+          <a class="footer__link" href="#process">Процесс</a>
+          <a class="footer__link" href="#pricing">Пакеты</a>
+          <a class="footer__link" href="#faq">FAQ</a>
+          <a class="footer__link" href="#contact">Контакты</a>
+        </div>
+
+        <div class="footer__right">
+          <a class="btn btn--ghost btn--sm" target="_blank" rel="noopener" href="https://instagram.com/kursiv_kz">@kursiv_kz</a>
+          <a class="btn btn--primary btn--sm" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+            WhatsApp
+            <span class="btn__shine" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <div>© <span id="year2"></span> KURSIV. Все права защищены.</div>
+        <div class="footer__tiny">Design-first • Strategy-driven • Measurable</div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- MODALS -->
+  <div class="modal" id="modalSMM" aria-hidden="true" role="dialog" aria-label="Состав работ: SMM">
+    <div class="modal__panel">
+      <div class="modal__top">
+        <div class="modal__title">SMM-продвижение — состав работ</div>
+        <button class="icon-btn modalClose" type="button" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal__content">
+        <div class="modal__grid">
+          <div class="modal__block">
+            <div class="modal__h">Старт</div>
+            <ul class="modal__list">
+              <li>Аудит и цели</li>
+              <li>ЦА и оффер</li>
+              <li>План контента</li>
+              <li>Точки доверия</li>
+            </ul>
+          </div>
+          <div class="modal__block">
+            <div class="modal__h">Контент</div>
+            <ul class="modal__list">
+              <li>Рубрики + сценарии</li>
+              <li>Сторис-воронка</li>
+              <li>Креативы и визуал</li>
+              <li>Публикации</li>
+            </ul>
+          </div>
+          <div class="modal__block">
+            <div class="modal__h">Усиление</div>
+            <ul class="modal__list">
+              <li>Аналитика и отчёт</li>
+              <li>Гипотезы</li>
+              <li>Тесты</li>
+              <li>Оптимизация</li>
+            </ul>
+          </div>
+        </div>
+        <div class="modal__cta">
+          <a class="btn btn--primary magnetic" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+            Запросить КП по SMM
+            <span class="btn__shine" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="modal__backdrop modalClose" aria-hidden="true"></div>
+  </div>
+
+  <div class="modal" id="modalBranding" aria-hidden="true" role="dialog" aria-label="Состав работ: Брендинг">
+    <div class="modal__panel">
+      <div class="modal__top">
+        <div class="modal__title">Брендинг — что входит в брендбук</div>
+        <button class="icon-btn modalClose" type="button" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal__content">
+        <div class="modal__grid">
+          <div class="modal__block">
+            <div class="modal__h">Стратегия</div>
+            <ul class="modal__list">
+              <li>Позиционирование</li>
+              <li>УТП</li>
+              <li>Сообщения бренда</li>
+              <li>Тон общения</li>
+            </ul>
+          </div>
+          <div class="modal__block">
+            <div class="modal__h">Айдентика</div>
+            <ul class="modal__list">
+              <li>Логотип + версии</li>
+              <li>Палитра</li>
+              <li>Типографика</li>
+              <li>Сетка и правила</li>
+            </ul>
+          </div>
+          <div class="modal__block">
+            <div class="modal__h">Носители</div>
+            <ul class="modal__list">
+              <li>Визитки</li>
+              <li>Шаблоны соцсетей</li>
+              <li>Презентация</li>
+              <li>Лендинг-структура</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="modal__cta">
+          <a class="btn btn--primary magnetic" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+            Запросить брендбук
+            <span class="btn__shine" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="modal__backdrop modalClose" aria-hidden="true"></div>
+  </div>
+
+  <div class="modal" id="modalDesign" aria-hidden="true" role="dialog" aria-label="Состав работ: Дизайн">
+    <div class="modal__panel">
+      <div class="modal__top">
+        <div class="modal__title">Лого + фирменные шаблоны — примеры</div>
+        <button class="icon-btn modalClose" type="button" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="modal__content">
+        <div class="gallery">
+          <button class="gallery__item" type="button" data-lightbox="g1" aria-label="Открыть визуал 1">
+            <img src="./images/whitelabel.jpg" alt="Design mock 1" loading="lazy"/>
+          </button>
+          <button class="gallery__item" type="button" data-lightbox="g2" aria-label="Открыть визуал 2">
+            <img src="./images/businesscard.jpg" alt="Design mock 2" loading="lazy"/>
+          </button>
+          <button class="gallery__item" type="button" data-lightbox="g3" aria-label="Открыть визуал 3">
+            <img src="./images/graphic.jpg" alt="Design mock 3" loading="lazy"/>
+          </button>
+          <button class="gallery__item" type="button" data-lightbox="g4" aria-label="Открыть визуал 4">
+            <img src="./images/brandbook.jpg" alt="Design mock 4" loading="lazy"/>
+          </button>
+        </div>
+
+        <div class="modal__cta">
+          <a class="btn btn--primary magnetic" target="_blank" rel="noopener" href="http://wa.me/7788340233">
+            Заказать дизайн
+            <span class="btn__shine" aria-hidden="true"></span>
+          </a>
+          <a class="btn btn--ghost" target="_blank" rel="noopener" href="https://instagram.com/kursiv_kz">
+            Посмотреть стиль в Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="modal__backdrop modalClose" aria-hidden="true"></div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox__inner">
+      <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Закрыть">✕</button>
+      <img class="lightbox__img" id="lightboxImg" alt="" />
+      <div class="lightbox__caption" id="lightboxCaption"></div>
+    </div>
+    <div class="lightbox__backdrop" id="lightboxBackdrop" aria-hidden="true"></div>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
